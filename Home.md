@@ -25,6 +25,6 @@ In line 6 (database constructor) you are able to change default configuration an
 To start web scraping from configured page start main.py script.
 
 
-Enjoy!
+## # Enjoy!
 
 Feel free to ask me about project :+1: 
