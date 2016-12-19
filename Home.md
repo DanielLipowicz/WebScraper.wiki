@@ -1,20 +1,18 @@
-Welcome to the WebScraper wiki!
+# Welcome to the WebScraper wiki!
 
 
+## How to configure:
 
+### To configure this project you need to have:
 
-How to configure:
+* Python 3.5
 
-To configure this project you need to have:
+* imported all used in project external packages as pymongo, Selenium, sklearn.
 
--Python 3.5
-
--imported all used in project external packages as pymongo, Selenium, sklearn.
-
--configured mongodb on local machine or remote
+* configured mongodb on local machine or remote
 https://docs.mongodb.com/manual/installation/
 
-After that you need to configure:
+### After that you need to configure:
 
 * src/databases/mogodbConfig.py
 
