@@ -10,7 +10,7 @@
 * imported all used in project external packages as pymongo, Selenium, sklearn.
 
 * configured mongodb on local machine or remote
-https://docs.mongodb.com/manual/installation/
+https://docs.mongodb.com/manual/installation/#tutorials
 
 ### After that you need to configure:
 
