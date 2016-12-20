@@ -24,6 +24,16 @@ In line 8 set database and collection name. This names would be use to writing a
 In line 6 (database constructor) you are able to change default configuration and point on different database connection. This class are use to reading operation.  
 To start web scraping from configured page start main.py script.
 
+### Database
+
+To execute script on already downloaded database you need to import data from .bson file.
+https://docs.mongodb.com/manual/reference/program/mongoimport/
+
+## How to use
+
+### Web scraper configuration
+In file main.py you could define `keywords` which will be use for Web Scraping.
+Then execute `scraping_data_operations.scrap_data(keywords)`
 
 ## Enjoy!
 
