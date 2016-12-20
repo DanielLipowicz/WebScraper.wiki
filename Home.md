@@ -33,7 +33,13 @@ https://docs.mongodb.com/manual/reference/program/mongoimport/
 
 ### Web scraper configuration
 In file main.py you could define `keywords` which will be use for Web Scraping.
-Then execute `scraping_data_operations.scrap_data(keywords)`
+Then execute `scraping_data_operations.scrap_data(keywords)`for download all keywords data. 
+Also when you would like to change searching criteria you need to modify `scrap_page` method in line `page.search_by_keyword(keyword)`. Change method for different from `MainSearchPage` object.
+
+### Computing scripts (tmp folder)
+
+Computing scripts are use for ad hoc implementation data mining algorithm. This part of code really need some refactor. First script compute Naive bayesian classifier for predefined data. 
+Second one implement k-means graph.   
 
 ## Enjoy!
 
